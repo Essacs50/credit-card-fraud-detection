@@ -1,0 +1,75 @@
+{
+  "rows_after_dedup": 283726,
+  "frauds_after_dedup": 473,
+  "duplicates_dropped": 1081,
+  "features": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "amount_scaled",
+    "log_amount",
+    "hour_sin",
+    "hour_cos"
+  ],
+  "dropped_features": [
+    "Time"
+  ],
+  "time_split": {
+    "train_end_s": 86400,
+    "val_end_s": 129600,
+    "train": 144236,
+    "val": 47292,
+    "test": 92198,
+    "frauds": {
+      "train": 272,
+      "val": 87,
+      "test": 114
+    },
+    "scaler_center": 23.47,
+    "scaler_scale": 74.01
+  },
+  "strat_split": {
+    "ratios": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "seed": 42,
+    "train": 198608,
+    "val": 42559,
+    "test": 42559,
+    "frauds": {
+      "train": 331,
+      "val": 71,
+      "test": 71
+    },
+    "scaler_center": 22.08,
+    "scaler_scale": 72.00999999999999
+  },
+  "headline_split": "time"
+}

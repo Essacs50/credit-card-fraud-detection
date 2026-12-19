@@ -1,0 +1,540 @@
+{
+  "assumptions": {
+    "cost_false_block_eur": 8.0,
+    "cost_missed_fraud_fixed_eur": 15.0,
+    "cost_missed_fraud_total": "transaction amount + fixed handling"
+  },
+  "headline_model": "Logistic regression",
+  "headline_split": "time",
+  "detail": {
+    "Logistic regression": {
+      "threshold": 0.999998,
+      "val": {
+        "threshold": 0.999998,
+        "blocked": 86,
+        "blocked_pct": 0.182,
+        "frauds_caught": 71,
+        "frauds_missed": 16,
+        "false_blocks": 15,
+        "recall": 0.8161,
+        "precision": 0.8256,
+        "fraud_eur_caught": 4312.6,
+        "value_caught_pct": 44.41,
+        "cost_missed_eur": 5638.21,
+        "cost_false_blocks_eur": 120.0,
+        "total_cost_eur": 5758.21,
+        "cost_per_1000_tx_eur": 121.76
+      },
+      "test": {
+        "threshold": 0.999998,
+        "blocked": 84,
+        "blocked_pct": 0.091,
+        "frauds_caught": 76,
+        "frauds_missed": 38,
+        "false_blocks": 8,
+        "recall": 0.6667,
+        "precision": 0.9048,
+        "fraud_eur_caught": 11129.58,
+        "value_caught_pct": 67.82,
+        "cost_missed_eur": 5852.06,
+        "cost_false_blocks_eur": 64.0,
+        "total_cost_eur": 5916.06,
+        "cost_per_1000_tx_eur": 64.17
+      }
+    },
+    "Linear SVM": {
+      "threshold": 0.079857,
+      "val": {
+        "threshold": 0.079857,
+        "blocked": 125,
+        "blocked_pct": 0.264,
+        "frauds_caught": 68,
+        "frauds_missed": 19,
+        "false_blocks": 57,
+        "recall": 0.7816,
+        "precision": 0.544,
+        "fraud_eur_caught": 4207.84,
+        "value_caught_pct": 43.33,
+        "cost_missed_eur": 5787.97,
+        "cost_false_blocks_eur": 456.0,
+        "total_cost_eur": 6243.97,
+        "cost_per_1000_tx_eur": 132.03
+      },
+      "test": {
+        "threshold": 0.079857,
+        "blocked": 173,
+        "blocked_pct": 0.188,
+        "frauds_caught": 76,
+        "frauds_missed": 38,
+        "false_blocks": 97,
+        "recall": 0.6667,
+        "precision": 0.4393,
+        "fraud_eur_caught": 10990.69,
+        "value_caught_pct": 66.97,
+        "cost_missed_eur": 5990.95,
+        "cost_false_blocks_eur": 776.0,
+        "total_cost_eur": 6766.95,
+        "cost_per_1000_tx_eur": 73.4
+      }
+    },
+    "KNN (k=5)": {
+      "threshold": 0.360978,
+      "val": {
+        "threshold": 0.360978,
+        "blocked": 96,
+        "blocked_pct": 0.203,
+        "frauds_caught": 68,
+        "frauds_missed": 19,
+        "false_blocks": 28,
+        "recall": 0.7816,
+        "precision": 0.7083,
+        "fraud_eur_caught": 4017.78,
+        "value_caught_pct": 41.37,
+        "cost_missed_eur": 5978.03,
+        "cost_false_blocks_eur": 224.0,
+        "total_cost_eur": 6202.03,
+        "cost_per_1000_tx_eur": 131.14
+      },
+      "test": {
+        "threshold": 0.360978,
+        "blocked": 109,
+        "blocked_pct": 0.118,
+        "frauds_caught": 82,
+        "frauds_missed": 32,
+        "false_blocks": 27,
+        "recall": 0.7193,
+        "precision": 0.7523,
+        "fraud_eur_caught": 7047.26,
+        "value_caught_pct": 42.94,
+        "cost_missed_eur": 9844.38,
+        "cost_false_blocks_eur": 216.0,
+        "total_cost_eur": 10060.38,
+        "cost_per_1000_tx_eur": 109.12
+      }
+    },
+    "Decision tree": {
+      "threshold": 0.995554,
+      "val": {
+        "threshold": 0.995554,
+        "blocked": 132,
+        "blocked_pct": 0.279,
+        "frauds_caught": 63,
+        "frauds_missed": 24,
+        "false_blocks": 69,
+        "recall": 0.7241,
+        "precision": 0.4773,
+        "fraud_eur_caught": 3748.24,
+        "value_caught_pct": 38.6,
+        "cost_missed_eur": 6322.57,
+        "cost_false_blocks_eur": 552.0,
+        "total_cost_eur": 6874.57,
+        "cost_per_1000_tx_eur": 145.36
+      },
+      "test": {
+        "threshold": 0.995554,
+        "blocked": 193,
+        "blocked_pct": 0.209,
+        "frauds_caught": 81,
+        "frauds_missed": 33,
+        "false_blocks": 112,
+        "recall": 0.7105,
+        "precision": 0.4197,
+        "fraud_eur_caught": 11856.49,
+        "value_caught_pct": 72.24,
+        "cost_missed_eur": 5050.15,
+        "cost_false_blocks_eur": 896.0,
+        "total_cost_eur": 5946.15,
+        "cost_per_1000_tx_eur": 64.49
+      }
+    },
+    "Random forest": {
+      "threshold": 0.439596,
+      "val": {
+        "threshold": 0.439596,
+        "blocked": 80,
+        "blocked_pct": 0.169,
+        "frauds_caught": 68,
+        "frauds_missed": 19,
+        "false_blocks": 12,
+        "recall": 0.7816,
+        "precision": 0.85,
+        "fraud_eur_caught": 4310.59,
+        "value_caught_pct": 44.39,
+        "cost_missed_eur": 5685.22,
+        "cost_false_blocks_eur": 96.0,
+        "total_cost_eur": 5781.22,
+        "cost_per_1000_tx_eur": 122.25
+      },
+      "test": {
+        "threshold": 0.439596,
+        "blocked": 90,
+        "blocked_pct": 0.098,
+        "frauds_caught": 84,
+        "frauds_missed": 30,
+        "false_blocks": 6,
+        "recall": 0.7368,
+        "precision": 0.9333,
+        "fraud_eur_caught": 11829.99,
+        "value_caught_pct": 72.08,
+        "cost_missed_eur": 5031.65,
+        "cost_false_blocks_eur": 48.0,
+        "total_cost_eur": 5079.65,
+        "cost_per_1000_tx_eur": 55.1
+      }
+    },
+    "Naive Bayes": {
+      "threshold": 1.0,
+      "val": {
+        "threshold": 1.0,
+        "blocked": 672,
+        "blocked_pct": 1.421,
+        "frauds_caught": 73,
+        "frauds_missed": 14,
+        "false_blocks": 599,
+        "recall": 0.8391,
+        "precision": 0.1086,
+        "fraud_eur_caught": 4218.75,
+        "value_caught_pct": 43.44,
+        "cost_missed_eur": 5702.06,
+        "cost_false_blocks_eur": 4792.0,
+        "total_cost_eur": 10494.06,
+        "cost_per_1000_tx_eur": 221.9
+      },
+      "test": {
+        "threshold": 1.0,
+        "blocked": 1272,
+        "blocked_pct": 1.38,
+        "frauds_caught": 75,
+        "frauds_missed": 39,
+        "false_blocks": 1197,
+        "recall": 0.6579,
+        "precision": 0.059,
+        "fraud_eur_caught": 10583.4,
+        "value_caught_pct": 64.49,
+        "cost_missed_eur": 6413.24,
+        "cost_false_blocks_eur": 9576.0,
+        "total_cost_eur": 15989.24,
+        "cost_per_1000_tx_eur": 173.42
+      }
+    }
+  },
+  "board": [
+    {
+      "model": "KNN (k=5)",
+      "scheme": "strat",
+      "thr": 0.19653,
+      "val_cost_eur": 5875.94,
+      "test_cost_eur": 3302.16,
+      "do_nothing_eur": 10305.67,
+      "saving_eur": 7003.51,
+      "saving_pct": 68.0,
+      "recall": 0.7465,
+      "precision": 0.631,
+      "blocked": 84,
+      "blocked_pct": 0.197,
+      "false_blocks": 31,
+      "value_caught_pct": 69.87,
+      "cost_at_0.5_eur": 5632.62,
+      "cost_at_bestF1_eur": 5832.82
+    },
+    {
+      "model": "Random forest",
+      "scheme": "strat",
+      "thr": 0.179556,
+      "val_cost_eur": 889.56,
+      "test_cost_eur": 3575.8,
+      "do_nothing_eur": 10305.67,
+      "saving_eur": 6729.87,
+      "saving_pct": 65.3,
+      "recall": 0.7887,
+      "precision": 0.8,
+      "blocked": 70,
+      "blocked_pct": 0.164,
+      "false_blocks": 14,
+      "value_caught_pct": 64.95,
+      "cost_at_0.5_eur": 3758.73,
+      "cost_at_bestF1_eur": 5363.08
+    },
+    {
+      "model": "Logistic regression",
+      "scheme": "strat",
+      "thr": 1.0,
+      "val_cost_eur": 930.46,
+      "test_cost_eur": 3702.1,
+      "do_nothing_eur": 10305.67,
+      "saving_eur": 6603.57,
+      "saving_pct": 64.1,
+      "recall": 0.7606,
+      "precision": 0.8182,
+      "blocked": 66,
+      "blocked_pct": 0.155,
+      "false_blocks": 12,
+      "value_caught_pct": 63.74,
+      "cost_at_0.5_eur": 10971.71,
+      "cost_at_bestF1_eur": 3834.79
+    },
+    {
+      "model": "Linear SVM",
+      "scheme": "strat",
+      "thr": 0.048366,
+      "val_cost_eur": 1019.6,
+      "test_cost_eur": 3786.79,
+      "do_nothing_eur": 10305.67,
+      "saving_eur": 6518.88,
+      "saving_pct": 63.3,
+      "recall": 0.7746,
+      "precision": 0.679,
+      "blocked": 81,
+      "blocked_pct": 0.19,
+      "false_blocks": 26,
+      "value_caught_pct": 63.87,
+      "cost_at_0.5_eur": 6625.5,
+      "cost_at_bestF1_eur": 3874.79
+    },
+    {
+      "model": "Decision tree",
+      "scheme": "strat",
+      "thr": 0.992087,
+      "val_cost_eur": 1416.55,
+      "test_cost_eur": 4221.86,
+      "do_nothing_eur": 10305.67,
+      "saving_eur": 6083.81,
+      "saving_pct": 59.0,
+      "recall": 0.7606,
+      "precision": 0.6667,
+      "blocked": 81,
+      "blocked_pct": 0.19,
+      "false_blocks": 27,
+      "value_caught_pct": 59.41,
+      "cost_at_0.5_eur": 4635.02,
+      "cost_at_bestF1_eur": 4566.19
+    },
+    {
+      "model": "Naive Bayes",
+      "scheme": "strat",
+      "thr": 1.0,
+      "val_cost_eur": 5138.47,
+      "test_cost_eur": 8112.02,
+      "do_nothing_eur": 10305.67,
+      "saving_eur": 2193.65,
+      "saving_pct": 21.3,
+      "recall": 0.7746,
+      "precision": 0.0935,
+      "blocked": 588,
+      "blocked_pct": 1.382,
+      "false_blocks": 533,
+      "value_caught_pct": 60.95,
+      "cost_at_0.5_eur": 11032.88,
+      "cost_at_bestF1_eur": 8112.02
+    },
+    {
+      "model": "Random forest",
+      "scheme": "time",
+      "thr": 0.439596,
+      "val_cost_eur": 5781.22,
+      "test_cost_eur": 5079.65,
+      "do_nothing_eur": 18121.64,
+      "saving_eur": 13041.99,
+      "saving_pct": 72.0,
+      "recall": 0.7368,
+      "precision": 0.9333,
+      "blocked": 90,
+      "blocked_pct": 0.098,
+      "false_blocks": 6,
+      "value_caught_pct": 72.08,
+      "cost_at_0.5_eur": 6688.54,
+      "cost_at_bestF1_eur": 4844.29
+    },
+    {
+      "model": "Logistic regression",
+      "scheme": "time",
+      "thr": 0.999998,
+      "val_cost_eur": 5758.21,
+      "test_cost_eur": 5916.06,
+      "do_nothing_eur": 18121.64,
+      "saving_eur": 12205.58,
+      "saving_pct": 67.4,
+      "recall": 0.6667,
+      "precision": 0.9048,
+      "blocked": 84,
+      "blocked_pct": 0.091,
+      "false_blocks": 8,
+      "value_caught_pct": 67.82,
+      "cost_at_0.5_eur": 33902.04,
+      "cost_at_bestF1_eur": 5268.82
+    },
+    {
+      "model": "Decision tree",
+      "scheme": "time",
+      "thr": 0.995554,
+      "val_cost_eur": 6766.92,
+      "test_cost_eur": 5946.15,
+      "do_nothing_eur": 18121.64,
+      "saving_eur": 12175.49,
+      "saving_pct": 67.2,
+      "recall": 0.7105,
+      "precision": 0.4197,
+      "blocked": 193,
+      "blocked_pct": 0.209,
+      "false_blocks": 112,
+      "value_caught_pct": 72.24,
+      "cost_at_0.5_eur": 13586.15,
+      "cost_at_bestF1_eur": 10864.3
+    },
+    {
+      "model": "Linear SVM",
+      "scheme": "time",
+      "thr": 0.079857,
+      "val_cost_eur": 6243.97,
+      "test_cost_eur": 6766.95,
+      "do_nothing_eur": 18121.64,
+      "saving_eur": 11354.69,
+      "saving_pct": 62.7,
+      "recall": 0.6667,
+      "precision": 0.4393,
+      "blocked": 173,
+      "blocked_pct": 0.188,
+      "false_blocks": 97,
+      "value_caught_pct": 66.97,
+      "cost_at_0.5_eur": 11998.89,
+      "cost_at_bestF1_eur": 7573.37
+    },
+    {
+      "model": "KNN (k=5)",
+      "scheme": "time",
+      "thr": 0.360978,
+      "val_cost_eur": 6202.03,
+      "test_cost_eur": 10060.38,
+      "do_nothing_eur": 18121.64,
+      "saving_eur": 8061.26,
+      "saving_pct": 44.5,
+      "recall": 0.7193,
+      "precision": 0.7523,
+      "blocked": 109,
+      "blocked_pct": 0.118,
+      "false_blocks": 27,
+      "value_caught_pct": 42.94,
+      "cost_at_0.5_eur": 10467.95,
+      "cost_at_bestF1_eur": 10060.38
+    },
+    {
+      "model": "Naive Bayes",
+      "scheme": "time",
+      "thr": 1.0,
+      "val_cost_eur": 8133.95,
+      "test_cost_eur": 15989.24,
+      "do_nothing_eur": 18121.64,
+      "saving_eur": 2132.4,
+      "saving_pct": 11.8,
+      "recall": 0.6579,
+      "precision": 0.059,
+      "blocked": 1272,
+      "blocked_pct": 1.38,
+      "false_blocks": 1197,
+      "value_caught_pct": 64.49,
+      "cost_at_0.5_eur": 22116.64,
+      "cost_at_bestF1_eur": 15989.24
+    }
+  ],
+  "sensitivity": {
+    "fp_grid": [
+      2,
+      5,
+      8,
+      15,
+      25
+    ],
+    "fn_grid": [
+      5,
+      15,
+      25
+    ],
+    "threshold_matrix": [
+      [
+        0.7169,
+        0.7169,
+        0.7169
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "blocked_pct_matrix": [
+      [
+        2.033,
+        2.033,
+        2.033
+      ],
+      [
+        0.091,
+        0.091,
+        0.091
+      ],
+      [
+        0.091,
+        0.091,
+        0.091
+      ],
+      [
+        0.091,
+        0.091,
+        0.091
+      ],
+      [
+        0.091,
+        0.091,
+        0.091
+      ]
+    ],
+    "cost_matrix": [
+      [
+        6374.55,
+        6524.55,
+        6674.55
+      ],
+      [
+        5512.06,
+        5892.06,
+        6272.06
+      ],
+      [
+        5536.06,
+        5916.06,
+        6296.06
+      ],
+      [
+        5592.06,
+        5972.06,
+        6352.06
+      ],
+      [
+        5672.06,
+        6052.06,
+        6432.06
+      ]
+    ]
+  },
+  "test_period": {
+    "rows": 92198,
+    "frauds": 114,
+    "fraud_amount_eur": 16411.64,
+    "do_nothing_cost_eur": 18121.64
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "rows": 284807,
+  "columns": 32,
+  "frauds": 492,
+  "fraud_share_pct": 0.1727,
+  "imbalance_ratio": 577.9,
+  "amount_median": 22.0,
+  "amount_mean": 88.35,
+  "amount_max": 25691.16,
+  "fraud_amount_median": 9.25,
+  "fraud_amount_mean": 122.21,
+  "fraud_amount_total": 60127.97,
+  "genuine_amount_total": 25102462.04,
+  "exact_duplicate_rows": 1081,
+  "frauds_in_duplicates": 19,
+  "day1_transactions": 144786,
+  "day2_transactions": 140021,
+  "day1_frauds": 281,
+  "day2_frauds": 211
+}

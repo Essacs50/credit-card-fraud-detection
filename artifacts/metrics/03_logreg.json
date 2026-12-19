@@ -1,0 +1,84 @@
+{
+  "model": "logreg",
+  "display_name": "Logistic regression (class_weight=balanced)",
+  "variants": {
+    "plain": {
+      "val": {
+        "pr_auc": 0.6739,
+        "roc_auc": 0.945,
+        "precision": 0.7576,
+        "recall": 0.5747,
+        "f1": 0.6536,
+        "flagged": 66,
+        "tp": 50,
+        "fp": 16,
+        "fn": 37,
+        "tn": 47189
+      },
+      "test": {
+        "pr_auc": 0.5998,
+        "roc_auc": 0.9653,
+        "precision": 0.6932,
+        "recall": 0.5351,
+        "f1": 0.604,
+        "flagged": 88,
+        "tp": 61,
+        "fp": 27,
+        "fn": 53,
+        "tn": 92057
+      }
+    },
+    "balanced": {
+      "val": {
+        "pr_auc": 0.8063,
+        "roc_auc": 0.9691,
+        "precision": 0.0547,
+        "recall": 0.8966,
+        "f1": 0.1031,
+        "flagged": 1426,
+        "tp": 78,
+        "fp": 1348,
+        "fn": 9,
+        "tn": 45857
+      },
+      "test": {
+        "pr_auc": 0.741,
+        "roc_auc": 0.9658,
+        "precision": 0.0254,
+        "recall": 0.9035,
+        "f1": 0.0494,
+        "flagged": 4058,
+        "tp": 103,
+        "fp": 3955,
+        "fn": 11,
+        "tn": 88129
+      }
+    }
+  },
+  "strat": {
+    "val": {
+      "pr_auc": 0.6998,
+      "roc_auc": 0.9663,
+      "precision": 0.0502,
+      "recall": 0.8873,
+      "f1": 0.095,
+      "flagged": 1256,
+      "tp": 63,
+      "fp": 1193,
+      "fn": 8,
+      "tn": 41295
+    },
+    "test": {
+      "pr_auc": 0.6877,
+      "roc_auc": 0.9646,
+      "precision": 0.0541,
+      "recall": 0.8873,
+      "f1": 0.102,
+      "flagged": 1164,
+      "tp": 63,
+      "fp": 1101,
+      "fn": 8,
+      "tn": 41387
+    }
+  }
+}

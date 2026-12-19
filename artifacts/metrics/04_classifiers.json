@@ -1,0 +1,435 @@
+{
+  "models": {
+    "svm": {
+      "label": "Linear SVM",
+      "train_rows": 144236,
+      "fit_seconds": 3.7,
+      "time": {
+        "val": {
+          "threshold": 0.541178,
+          "pr_auc": 0.7327,
+          "roc_auc": 0.9531,
+          "precision": 0.8167,
+          "recall": 0.5632,
+          "f1": 0.6667,
+          "flagged": 60,
+          "tp": 49,
+          "fp": 11,
+          "fn": 38,
+          "tn": 47194
+        },
+        "test": {
+          "threshold": 0.541178,
+          "pr_auc": 0.5568,
+          "roc_auc": 0.9427,
+          "precision": 0.6957,
+          "recall": 0.4211,
+          "f1": 0.5246,
+          "flagged": 69,
+          "tp": 48,
+          "fp": 21,
+          "fn": 66,
+          "tn": 92063
+        }
+      },
+      "strat": {
+        "val": {
+          "threshold": 0.261928,
+          "pr_auc": 0.6513,
+          "roc_auc": 0.9709,
+          "precision": 0.7963,
+          "recall": 0.6056,
+          "f1": 0.688,
+          "flagged": 54,
+          "tp": 43,
+          "fp": 11,
+          "fn": 28,
+          "tn": 42477
+        },
+        "test": {
+          "threshold": 0.261928,
+          "pr_auc": 0.671,
+          "roc_auc": 0.9633,
+          "precision": 0.7586,
+          "recall": 0.6197,
+          "f1": 0.6822,
+          "flagged": 58,
+          "tp": 44,
+          "fp": 14,
+          "fn": 27,
+          "tn": 42474
+        }
+      }
+    },
+    "knn": {
+      "label": "KNN (k=5)",
+      "train_rows": 15000,
+      "fit_seconds": 0.0,
+      "time": {
+        "val": {
+          "threshold": 0.22381,
+          "pr_auc": 0.5343,
+          "roc_auc": 0.9132,
+          "precision": 0.5798,
+          "recall": 0.7931,
+          "f1": 0.6699,
+          "flagged": 119,
+          "tp": 69,
+          "fp": 50,
+          "fn": 18,
+          "tn": 47155
+        },
+        "test": {
+          "threshold": 0.22381,
+          "pr_auc": 0.6861,
+          "roc_auc": 0.8855,
+          "precision": 0.6296,
+          "recall": 0.7456,
+          "f1": 0.6827,
+          "flagged": 135,
+          "tp": 85,
+          "fp": 50,
+          "fn": 29,
+          "tn": 92034
+        }
+      },
+      "strat": {
+        "val": {
+          "threshold": 0.392773,
+          "pr_auc": 0.6844,
+          "roc_auc": 0.873,
+          "precision": 0.8704,
+          "recall": 0.662,
+          "f1": 0.752,
+          "flagged": 54,
+          "tp": 47,
+          "fp": 7,
+          "fn": 24,
+          "tn": 42481
+        },
+        "test": {
+          "threshold": 0.392773,
+          "pr_auc": 0.671,
+          "roc_auc": 0.88,
+          "precision": 0.8305,
+          "recall": 0.6901,
+          "f1": 0.7538,
+          "flagged": 59,
+          "tp": 49,
+          "fp": 10,
+          "fn": 22,
+          "tn": 42478
+        }
+      }
+    },
+    "dt": {
+      "label": "Decision tree",
+      "train_rows": 144236,
+      "fit_seconds": 4.5,
+      "time": {
+        "val": {
+          "threshold": 0.998742,
+          "pr_auc": 0.5667,
+          "roc_auc": 0.8612,
+          "precision": 0.8387,
+          "recall": 0.5977,
+          "f1": 0.698,
+          "flagged": 62,
+          "tp": 52,
+          "fp": 10,
+          "fn": 35,
+          "tn": 47195
+        },
+        "test": {
+          "threshold": 0.998742,
+          "pr_auc": 0.6043,
+          "roc_auc": 0.8579,
+          "precision": 0.8718,
+          "recall": 0.5965,
+          "f1": 0.7083,
+          "flagged": 78,
+          "tp": 68,
+          "fp": 10,
+          "fn": 46,
+          "tn": 92074
+        }
+      },
+      "strat": {
+        "val": {
+          "threshold": 0.999716,
+          "pr_auc": 0.6546,
+          "roc_auc": 0.8796,
+          "precision": 0.8772,
+          "recall": 0.7042,
+          "f1": 0.7812,
+          "flagged": 57,
+          "tp": 50,
+          "fp": 7,
+          "fn": 21,
+          "tn": 42481
+        },
+        "test": {
+          "threshold": 0.999716,
+          "pr_auc": 0.6634,
+          "roc_auc": 0.9078,
+          "precision": 0.8525,
+          "recall": 0.7324,
+          "f1": 0.7879,
+          "flagged": 61,
+          "tp": 52,
+          "fp": 9,
+          "fn": 19,
+          "tn": 42479
+        }
+      }
+    },
+    "rf": {
+      "label": "Random forest",
+      "train_rows": 144236,
+      "fit_seconds": 23.7,
+      "time": {
+        "val": {
+          "threshold": 0.67495,
+          "pr_auc": 0.7745,
+          "roc_auc": 0.9575,
+          "precision": 0.9,
+          "recall": 0.6207,
+          "f1": 0.7347,
+          "flagged": 60,
+          "tp": 54,
+          "fp": 6,
+          "fn": 33,
+          "tn": 47199
+        },
+        "test": {
+          "threshold": 0.67495,
+          "pr_auc": 0.7937,
+          "roc_auc": 0.9644,
+          "precision": 0.987,
+          "recall": 0.6667,
+          "f1": 0.7958,
+          "flagged": 77,
+          "tp": 76,
+          "fp": 1,
+          "fn": 38,
+          "tn": 92083
+        }
+      },
+      "strat": {
+        "val": {
+          "threshold": 0.501972,
+          "pr_auc": 0.8269,
+          "roc_auc": 0.9475,
+          "precision": 0.963,
+          "recall": 0.7324,
+          "f1": 0.832,
+          "flagged": 54,
+          "tp": 52,
+          "fp": 2,
+          "fn": 19,
+          "tn": 42486
+        },
+        "test": {
+          "threshold": 0.501972,
+          "pr_auc": 0.7706,
+          "roc_auc": 0.948,
+          "precision": 0.9167,
+          "recall": 0.7746,
+          "f1": 0.8397,
+          "flagged": 60,
+          "tp": 55,
+          "fp": 5,
+          "fn": 16,
+          "tn": 42483
+        }
+      }
+    },
+    "nb": {
+      "label": "Naive Bayes",
+      "train_rows": 144236,
+      "fit_seconds": 0.1,
+      "time": {
+        "val": {
+          "threshold": 1.0,
+          "pr_auc": 0.0984,
+          "roc_auc": 0.9811,
+          "precision": 0.1086,
+          "recall": 0.8391,
+          "f1": 0.1924,
+          "flagged": 672,
+          "tp": 73,
+          "fp": 599,
+          "fn": 14,
+          "tn": 46606
+        },
+        "test": {
+          "threshold": 1.0,
+          "pr_auc": 0.0497,
+          "roc_auc": 0.9611,
+          "precision": 0.059,
+          "recall": 0.6579,
+          "f1": 0.1082,
+          "flagged": 1272,
+          "tp": 75,
+          "fp": 1197,
+          "fn": 39,
+          "tn": 90887
+        }
+      },
+      "strat": {
+        "val": {
+          "threshold": 1.0,
+          "pr_auc": 0.0769,
+          "roc_auc": 0.9479,
+          "precision": 0.0917,
+          "recall": 0.7324,
+          "f1": 0.163,
+          "flagged": 567,
+          "tp": 52,
+          "fp": 515,
+          "fn": 19,
+          "tn": 41973
+        },
+        "test": {
+          "threshold": 1.0,
+          "pr_auc": 0.0791,
+          "roc_auc": 0.959,
+          "precision": 0.0935,
+          "recall": 0.7746,
+          "f1": 0.1669,
+          "flagged": 588,
+          "tp": 55,
+          "fp": 533,
+          "fn": 16,
+          "tn": 41955
+        }
+      }
+    }
+  },
+  "time_table": [
+    {
+      "model": "Random forest (100 trees)",
+      "train rows": "144,236",
+      "fit s": 23.7,
+      "PR-AUC val": 0.7745,
+      "PR-AUC test": 0.7937,
+      "ROC-AUC test": 0.9644,
+      "test precision": 0.987,
+      "test recall": 0.6667,
+      "test flagged": 77,
+      "test tp": 76,
+      "test fp": 1
+    },
+    {
+      "model": "K-nearest neighbours (k=5)",
+      "train rows": "15,000",
+      "fit s": 0.0,
+      "PR-AUC val": 0.5343,
+      "PR-AUC test": 0.6861,
+      "ROC-AUC test": 0.8855,
+      "test precision": 0.6296,
+      "test recall": 0.7456,
+      "test flagged": 135,
+      "test tp": 85,
+      "test fp": 50
+    },
+    {
+      "model": "Decision tree (depth 10)",
+      "train rows": "144,236",
+      "fit s": 4.5,
+      "PR-AUC val": 0.5667,
+      "PR-AUC test": 0.6043,
+      "ROC-AUC test": 0.8579,
+      "test precision": 0.8718,
+      "test recall": 0.5965,
+      "test flagged": 78,
+      "test tp": 68,
+      "test fp": 10
+    },
+    {
+      "model": "Linear SVM (Platt-calibrated)",
+      "train rows": "144,236",
+      "fit s": 3.7,
+      "PR-AUC val": 0.7327,
+      "PR-AUC test": 0.5568,
+      "ROC-AUC test": 0.9427,
+      "test precision": 0.6957,
+      "test recall": 0.4211,
+      "test flagged": 69,
+      "test tp": 48,
+      "test fp": 21
+    },
+    {
+      "model": "Gaussian naive Bayes",
+      "train rows": "144,236",
+      "fit s": 0.1,
+      "PR-AUC val": 0.0984,
+      "PR-AUC test": 0.0497,
+      "ROC-AUC test": 0.9611,
+      "test precision": 0.059,
+      "test recall": 0.6579,
+      "test flagged": 1272,
+      "test tp": 75,
+      "test fp": 1197
+    }
+  ],
+  "strat_table": [
+    {
+      "model": "Random forest (100 trees)",
+      "PR-AUC val": 0.8269,
+      "PR-AUC test": 0.7706,
+      "ROC-AUC test": 0.948,
+      "test precision": 0.9167,
+      "test recall": 0.7746,
+      "test flagged": 60
+    },
+    {
+      "model": "Linear SVM (Platt-calibrated)",
+      "PR-AUC val": 0.6513,
+      "PR-AUC test": 0.671,
+      "ROC-AUC test": 0.9633,
+      "test precision": 0.7586,
+      "test recall": 0.6197,
+      "test flagged": 58
+    },
+    {
+      "model": "K-nearest neighbours (k=5)",
+      "PR-AUC val": 0.6844,
+      "PR-AUC test": 0.671,
+      "ROC-AUC test": 0.88,
+      "test precision": 0.8305,
+      "test recall": 0.6901,
+      "test flagged": 59
+    },
+    {
+      "model": "Decision tree (depth 10)",
+      "PR-AUC val": 0.6546,
+      "PR-AUC test": 0.6634,
+      "ROC-AUC test": 0.9078,
+      "test precision": 0.8525,
+      "test recall": 0.7324,
+      "test flagged": 61
+    },
+    {
+      "model": "Gaussian naive Bayes",
+      "PR-AUC val": 0.0769,
+      "PR-AUC test": 0.0791,
+      "ROC-AUC test": 0.959,
+      "test precision": 0.0935,
+      "test recall": 0.7746,
+      "test flagged": 588
+    }
+  ],
+  "rf_top_features": {
+    "V14": 17.76,
+    "V10": 13.81,
+    "V12": 11.03,
+    "V17": 9.35,
+    "V4": 7.18,
+    "V11": 6.71,
+    "V3": 5.25,
+    "V2": 3.87,
+    "V16": 2.91,
+    "V7": 2.59
+  }
+}
