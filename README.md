@@ -4,6 +4,10 @@ Fraud detection on the ULB / Worldline credit card dataset: exploratory analysis
 leakage-free preprocessing, six classic classifiers compared on identical splits, and a
 decision threshold chosen on a money cost matrix instead of on accuracy or F1.
 
+**Live demo:** [the Space on Hugging Face](https://huggingface.co/spaces/Essacs50/credit-card-fraud-detection)
+scores a transaction in your browser (the forest compiled to JSON, no server). The same numbers
+are in the notebooks below.
+
 Every notebook is committed with its outputs, so the numbers and the plots can be read
 without running anything. The written analysis is in [`reports/report.md`](reports/report.md),
 with a plain-Arabic walkthrough in [`reports/report-arabic.md`](reports/report-arabic.md).
